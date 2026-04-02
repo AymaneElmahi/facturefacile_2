@@ -7,5 +7,5 @@ services:
     ports:
       - "3000:3000"
     command: npm run dev
-    environment:
-      - NODE_ENV=development
+    env_file:
+      - .env.local
